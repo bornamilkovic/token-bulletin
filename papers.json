@@ -58,5 +58,17 @@
       "SAP weighs 10,000 job cuts for AI",
       "AI use in Dutch firms more than doubles in a year"
     ]
+  },
+  {
+    "number": 6,
+    "year": 2026,
+    "week": 49,
+    "date": "2026-12-05",
+    "pdf": "papers/2026/tb-2026-49.pdf",
+    "headlines": [
+      "Anthropic hits the brakes on its next big model",
+      "AI behind 28% of US job cuts in November",
+      "A European model with Dutch help, and fresh money for Eindhoven"
+    ]
   }
 ]
