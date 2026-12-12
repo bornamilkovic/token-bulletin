@@ -70,5 +70,17 @@
       "AI behind 28% of US job cuts in November",
       "A European model with Dutch help, and fresh money for Eindhoven"
     ]
+  },
+  {
+    "number": 7,
+    "year": 2026,
+    "week": 50,
+    "date": "2026-12-12",
+    "pdf": "papers/2026/tb-2026-50.pdf",
+    "headlines": [
+      "TIME names Anthropic's Dario Amodei its Person of the Year",
+      "F5 AI Guardrails flaw is under active attack",
+      "Croatia wants 40% of firms using AI by 2032"
+    ]
   }
 ]
